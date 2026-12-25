@@ -38,12 +38,13 @@
 Мова французька, внизу короткий блок англійською, як зараз.
 
 1. **Верхній блок**, тло `#0E3B38`:
+   - угорі праворуч посилання «Politique de confidentialité»;
    - логотип «Civi[note]», де «note» на жовтому маркері;
    - заголовок «Réussissez l’examen [civique]»;
    - підпис «Carte de séjour, carte de résident, naturalisation.»;
    - плашки «Sans publicité», «Sans compte», «Hors ligne»;
    - рядок про Google Play (нижче);
-   - екран «Accueil» у рамці телефона: праворуч на широкому екрані, під текстом на телефоні. Знизу обрізаний краєм блоку, як на знімках у магазині.
+   - екран «Accueil» у рамці телефона, по центру під текстом на всіх ширинах (зміна після перегляду власником 2026-12-25). Знизу обрізаний краєм блоку, як на знімках у магазині.
 2. **«Trois examens civiques, une application»**: три картки з назвою, для кого іспит і кількістю офіційних питань:
    - Carte de séjour pluriannuelle: «Première demande de cette carte», 190;
    - Carte de résident: «Première demande de cette carte», 209;
