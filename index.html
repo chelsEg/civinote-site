@@ -4,47 +4,116 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Civinote – Préparation à l’examen civique</title>
-<meta name="description" content="Civinote, application mobile indépendante pour préparer l’examen civique.">
-<style>
-  :root { color-scheme: light dark; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55;
-         max-width: 44rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
-  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
-  h2 { font-size: 1.15rem; margin-top: 2rem; }
-  .meta { opacity: .75; margin-top: 0; }
-  hr { margin: 3rem 0 2rem; border: 0; border-top: 1px solid currentColor; opacity: .25; }
-</style>
+<meta name="description" content="QCM examen civique gratuit&nbsp;: carte de séjour, carte de résident, naturalisation.">
+<meta name="theme-color" content="#0E3B38">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Civinote</h1>
-<p class="meta">Application mobile pour préparer l’examen civique</p>
+<header class="hero dark">
+  <div class="wrap">
+    <div class="intro">
+      <a class="logo" href="./" aria-label="Civinote" aria-current="page">Civi<span class="mark">note</span></a>
+      <h1>Réussissez l’examen <span class="mark">civique</span></h1>
+      <p class="lead">Carte de séjour, carte de résident, naturalisation.</p>
+      <ul class="pills">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Sans publicité</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Sans compte</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Hors ligne</li>
+      </ul>
+      <!-- After the public release, replace the next line with:
+      <p class="play"><a class="button" href="https://play.google.com/store/apps/details?id=app.civinote.fr">Disponible sur Google Play</a></p>
+      -->
+      <p class="play">Bientôt sur Google Play</p>
+    </div>
+    <div class="phone">
+      <img src="assets/accueil.webp" width="720" height="1333" alt="Écran d’accueil de Civinote&nbsp;: 47&nbsp;% de questions apprises, série du jour et cinq thèmes">
+    </div>
+  </div>
+</header>
 
-<p>Civinote aide à préparer l’examen civique demandé pour la carte de séjour pluriannuelle : les questions de
-connaissance de la liste publiée par le ministère de l’Intérieur, des mises en situation et des examens blancs.
-L’application fonctionne sans connexion Internet, sans compte et sans publicité.</p>
+<main>
 
-<p>Civinote est une application privée et indépendante. Elle n’est pas liée à l’État français, au ministère de
-l’Intérieur ni à aucun organisme public.</p>
+<section class="section">
+  <div class="wrap">
+    <h2>Trois examens civiques, une application</h2>
+    <ul class="exams">
+      <li>
+        <h3>Carte de séjour pluriannuelle</h3>
+        <p>Première demande de cette carte</p>
+        <p class="count"><b>190</b> questions officielles</p>
+      </li>
+      <li>
+        <h3>Carte de résident</h3>
+        <p>Première demande de cette carte</p>
+        <p class="count"><b>209</b> questions officielles</p>
+      </li>
+      <li>
+        <h3>Naturalisation</h3>
+        <p>Demande de nationalité française</p>
+        <p class="count"><b>258</b> questions officielles</p>
+      </li>
+    </ul>
+  </div>
+</section>
 
-<h2>Éditeur</h2>
-<p>Vladyslav Sakun, développeur indépendant.<br>
-Contact : <a href="mailto:app.civinote@gmail.com">app.civinote@gmail.com</a></p>
+<section class="section split">
+  <div class="wrap">
+    <h2>Ce que vous trouvez dans l’application</h2>
+    <ul class="features">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><strong>Toutes les questions de connaissance</strong> des listes publiées par le ministère de l’Intérieur, sous forme de QCM. Pour chacune&nbsp;: quatre réponses possibles, la bonne réponse, une explication simple et la source.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><strong>60 mises en situation</strong> rédigées par Civinote, pour vous entraîner à ce type de question.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><strong>Des examens blancs</strong> au format de l’examen civique. La répartition par thème suit celle de l’examen.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><strong>La série du jour</strong>&nbsp;: 10 questions, pour avancer un peu chaque jour.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><strong>«&nbsp;Mes erreurs&nbsp;»</strong>&nbsp;: revoyez les questions manquées jusqu’à les maîtriser. Votre progression, thème par thème, et le nombre de jours avant votre examen.</li>
+    </ul>
+  </div>
+</section>
 
-<h2>Documents</h2>
-<p><a href="privacy/">Politique de confidentialité</a></p>
+<section class="section split">
+  <div class="wrap">
+    <h2>Comment se passe le test civique&#8239;?</h2>
+    <div>
+      <ul class="figures">
+        <li><b>40</b> questions</li>
+        <li><b>45</b> minutes</li>
+        <li><b><span class="mark">32</span></b> bonnes réponses pour réussir</li>
+      </ul>
+      <p>C’est un QCM de 40 questions en 45 minutes&nbsp;: 28 questions de connaissance et 12 mises en situation.</p>
+    </div>
+  </div>
+</section>
 
-<hr>
+<section class="section split">
+  <div class="wrap">
+    <h2>Important</h2>
+    <div class="text">
+      <p>Civinote est une application privée et indépendante. Elle n’est pas liée à l’État français, au ministère de l’Intérieur ni à aucun organisme public, et elle ne les représente pas.</p>
+      <p>Les questions de connaissance viennent des listes officielles publiées par le ministère de l’Intérieur (direction de l’intégration et de l’accès à la nationalité)&nbsp;: <a href="https://formation-civique.interieur.gouv.fr/">formation-civique.interieur.gouv.fr</a> et <a href="https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html">immigration.interieur.gouv.fr</a>.</p>
+      <p>Les réponses proposées, les explications et les mises en situation sont rédigées par Civinote avec l’aide de l’intelligence artificielle et vérifiées, dans la mesure du possible, à partir des sources officielles. Le ministère ne publie pas les mises en situation de l’examen. Réussir les examens blancs ne garantit pas la réussite à l’examen.</p>
+    </div>
+  </div>
+</section>
 
-<div lang="en">
-<h1>Civinote</h1>
-<p class="meta">A mobile app for preparing the French civic exam</p>
-<p>Civinote helps candidates prepare for the civic exam required for the multi-year residence permit in France.
-It is a private, independent app, not affiliated with the French State or any public body.</p>
-<p>Publisher: Vladyslav Sakun, independent developer.<br>
-Contact: <a href="mailto:app.civinote@gmail.com">app.civinote@gmail.com</a></p>
-<p><a href="privacy/">Privacy policy</a></p>
-</div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <h2>Éditeur</h2>
+      <p>Vladyslav Sakun, développeur indépendant.<br>
+      Contact&nbsp;: <a href="mailto:app.civinote@gmail.com">app.civinote@gmail.com</a></p>
+      <p><a href="privacy/">Politique de confidentialité</a></p>
+    </div>
+    <div lang="en">
+      <h2>About Civinote</h2>
+      <p>Civinote helps candidates prepare for the French civic exam, required for the multi-year residence permit, the resident card and naturalisation. The app is in French, like the exam. It is free, has no ads, needs no account and works offline.</p>
+      <p>It is a private, independent app, not affiliated with the French State or any public body.</p>
+      <p><a href="privacy/">Privacy policy</a></p>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>
