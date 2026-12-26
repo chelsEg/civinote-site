@@ -44,7 +44,7 @@
    - підпис «Carte de séjour, carte de résident, naturalisation.»;
    - плашки «Sans publicité», «Sans compte», «Hors ligne»;
    - рядок про Google Play (нижче);
-   - екран «Accueil» у рамці телефона, по центру під текстом на всіх ширинах (зміна після перегляду власником 2026-12-25). Знизу обрізаний краєм блоку, як на знімках у магазині.
+   - екран «Accueil» у рамці телефона, по центру під текстом на всіх ширинах (зміна після перегляду власником 2026-12-25). Телефон показано цілим, з відступом під ним. Від 60em обабіч стоять ще два екрани, «Question» і «Progrès» (зміна після перегляду 2026-12-26).
 2. **«Trois examens civiques, une application»**: три картки з назвою, для кого іспит і кількістю офіційних питань:
    - Carte de séjour pluriannuelle: «Première demande de cette carte», 190;
    - Carte de résident: «Première demande de cette carte», 209;
@@ -61,7 +61,7 @@
 ## Вигляд
 
 - Кольори, радіуси, шрифти — з `civinote/docs/design/DESIGN.md`: заголовки Bricolage Grotesque, текст Inter, жовтий `#FFE27A` лише як маркер.
-- Контент завширшки до 1040 px, текст privacy — до 704 px. Працює від 320 px.
+- Контент на всю ширину вікна, до 1600 px (зміна після перегляду 2026-12-26), текст privacy — до 704 px. Працює від 320 px.
 - Без JavaScript і анімацій.
 - Контраст тексту не менший за 4,5:1, видимий фокус, нормальна структура заголовків.
 
@@ -73,7 +73,7 @@
 
 - HTML і один спільний `style.css`, без збирання, GitHub Pages як зараз.
 - Шрифти лежать у репозиторії (WOFF2, лише латиниця, з файлами ліцензій OFL). Google Fonts не підключаємо, щоб не передавати IP відвідувачів.
-- Екран: `civinote/build/store-screens/01-accueil.png` у WebP, близько 60 КБ.
+- Екрани: `01-accueil.png`, `02-question.png`, `04-progres.png` з `civinote/build/store-screens/` у WebP, 40–60 КБ кожен.
 - Значок сайту: SVG з `civinote/docs/design/screens/Icones.dc.html`, варіант A.
 - Шляхи відносні, бо сайт живе в підпапці `/civinote-site/`.
 - `docs/`, `README.md` і `LICENSE` не публікуються на сайті (`exclude` у `_config.yml`).
