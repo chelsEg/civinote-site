@@ -1,0 +1,21 @@
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# macOS
+.DS_Store
+
+# Jekyll, if the site is built locally
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
+.bundle/
+
+# Logs and local secrets
+*.log
+.env
+.env.*
